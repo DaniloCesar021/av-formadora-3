@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Climate Wardrobe Buddy</string>
+    <string name="title_activity_main">Climate Wardrobe Buddy</string>
+    <string name="package_name">com.climatewardrobebuddy</string>
+    <string name="custom_url_scheme">com.climatewardrobebuddy</string>
+</resources>
